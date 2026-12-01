@@ -39,9 +39,10 @@
                     </strong>
                 </p>
                 <h1>Howdy! I'm Jacob.</h1>
-                <p class="description">I'm a senior studying computer science and mathematical sciences at Clemson University's Honors College!</p>
-                <p class="description">My primary interests include high-performance computing, parallel algorithms, and systems programming. Outside of class, I do research, work as a teaching assistant, compete in hackathons, and play the <a href="https://www.clemson.edu/cah/academics/performing-arts/perform/orchestra.html" target="_blank">violin</a>!</p>
+                <p class="description">I'm a senior studying computer science and mathematical sciences at Clemson University's Honors College! After I graduate in May 2027, I'm heading back to Google as a full-time software engineer!</p>
+                <p class="description">My primary interests include high-performance computing, parallel algorithms, and systems software. Outside of class, I do research, work as a teaching assistant, compete in hackathons, and play the <a href="https://www.clemson.edu/cah/academics/performing-arts/perform/orchestra.html" target="_blank">violin</a>!</p>
                 <p class="description">I've interned with <a href="https://about.google/" target="_blank">Google</a> for optimizing network traffic hardware accelerators, <a href="https://www.nasa.gov/goddard/" target="_blank">NASA Goddard Space Flight Center</a> for accelerating sky localization algorithms on the GPU, <a href="https://www.cadence.com/en_US/home.html" target="_blank">Cadence Design Systems</a> for hardware verification, <a href="https://www.clemson.edu/cecas/vipr-gs/" target="_blank">VIPR-GS</a> for computer vision machine learning, and <a href="https://www.clemson.edu/ccit/research/" target="_blank">Clemson Research Computing and Data</a> for backend development!</p>
+                <p class="description">My research on GPU-accelerated sky localization was <a href="https://iopscience.iop.org/article/10.1088/1538-3873/aeb97b" target="_blank">published in PASP</a>, presented at the 247th American Astronomical Society Meeting, and won the "Most Impactful Award" at Clemson's HPC Day!</p>
                 <p class="description">Click here to see some of my <a href = #projects>recent projects</a>!</p>
             </div>
         </section>
@@ -50,85 +51,118 @@
             <section id="projects" class="snapsection">
                 <div class="bodytext">
                     <h1>Projects</h1>
+                    <div class="project-filters" role="group" aria-label="Filter projects">
+                        <button type="button" data-filter="all" aria-pressed="true">All</button>
+                        <button type="button" data-filter="systems" aria-pressed="false">Systems/Research</button>
+                        <button type="button" data-filter="hack" aria-pressed="false">Hackathons</button>
+                    </div>
                     <div id ="grid" class="projects-grid">
-                        <a class="project-link" href="https://github.com/jacobldavis/HPC-Mini-Cluster" target="_blank">
+                        <a class="project-link" data-kind="systems" href="https://github.com/jacobldavis/dealii/tree/mixed_test" target="_blank">
+                            <div class="project">
+                                <i class="fas fa-cubes project-icon"></i>
+                                <h2>deal.II</h2>
+                                <p>Mixed-precision support for the GPU matrix-free path of the deal.II finite element library with C++, Kokkos, and CUDA!</p>
+                            </div>
+                        </a>
+                        <a class="project-link" data-kind="systems" href="https://github.com/jacobldavis/uvm-eviction" target="_blank">
+                            <div class="project">
+                                <i class="fas fa-memory project-icon"></i>
+                                <h2>UVM Eviction</h2>
+                                <p>Eviction methods for NVIDIA's unified virtual memory driver, with kernel modules that log GPU page faults, prefetches, and evictions!</p>
+                            </div>
+                        </a>
+                        <a class="project-link" data-kind="hack" href="https://github.com/Jacob-M-Webster/Baton" target="_blank">
+                            <div class="project">
+                                <i class="fas fa-users-gear project-icon"></i>
+                                <h2>Baton</h2>
+                                <span class="project-award"><i class="fas fa-trophy"></i> 2nd Place Best Overall, PalmettoHacks</span>
+                                <p>Multi-user AI coding agents that a whole team can watch, comment on, and steer in a live shared session!</p>
+                            </div>
+                        </a>
+                        <a class="project-link" data-kind="systems" href="https://github.com/jacobldavis/HPC-Mini-Cluster" target="_blank">
                             <div class="project">
                                 <i class="fas fa-server project-icon"></i>
                                 <h2>HPC Mini Cluster</h2>
                                 <p>My procedure for building an HPC compute cluster using Raspberry Pis to run OpenMPI applications!</p>
                             </div>
                         </a>
-                        <a class="project-link" href="https://github.com/jacobldavis/ligo.skymap" target="_blank">
+                        <a class="project-link" data-kind="systems" href="https://github.com/jacobldavis/ligo.skymap" target="_blank">
                             <div class="project">
                                 <i class="fas fa-satellite project-icon"></i>
                                 <h2>BAYESTAR ligo.skymap</h2>
                                 <p>Reimplementation of a sky localization algorithm using JAX for a five times performance increase!</p>
                             </div>
                         </a>
-                        <a class="project-link" href="https://github.com/jacobldavis/CubicInterpolation" target="_blank">
+                        <a class="project-link" data-kind="systems" href="https://github.com/jacobldavis/CubicInterpolation" target="_blank">
                             <div class="project">
                                 <i class="fas fa-chart-line project-icon"></i>
                                 <h2>Cubic Interpolation</h2>
                                 <p>Benchmarking results for performing a cubic interpolation with different GPU and parallel programming frameworks!</p>
                             </div>
                         </a>
-                        <a class="project-link" href="https://github.com/jacobldavis/penano" target="_blank">
+                        <a class="project-link" data-kind="hack" href="https://github.com/jacobldavis/penano" target="_blank">
                             <div class="project">
                                 <i class="fas fa-music project-icon"></i>
                                 <h2>Penano</h2>
-                                <p>Won the "Best Musical Hack Award" at HackMIT. Synthesizer you can draw and play on paper using YOLO and MediaPipe!</p>
+                                <span class="project-award"><i class="fas fa-trophy"></i> Best Musical Hack, HackMIT</span>
+                                <p>Synthesizer you can draw and play on paper using YOLO and MediaPipe!</p>
                             </div>
                         </a>
-                        <a class="project-link" href="https://github.com/jacobldavis/astroaegis" target="_blank">
+                        <a class="project-link" data-kind="hack" href="https://github.com/jacobldavis/astroaegis" target="_blank">
                             <div class="project">
                                 <i class="fas fa-meteor project-icon"></i>
                                 <h2>AstroAegis</h2>
-                                <p>Won the "Most Inspirational Award" at Clemson's NASA SpaceApps. Asteroid collision and mitigation simulator in Vue, Godot, and Python!</p>
+                                <span class="project-award"><i class="fas fa-trophy"></i> Most Inspirational, NASA SpaceApps</span>
+                                <p>Asteroid collision and mitigation simulator in Vue, Godot, and Python!</p>
                             </div>
                         </a>
-                        <a class="project-link" href="https://github.com/jacobldavis/SCQuantum-SRNL-Challenge-2025" target="_blank">
+                        <a class="project-link" data-kind="hack" href="https://github.com/jacobldavis/SCQuantum-SRNL-Challenge-2025" target="_blank">
                             <div class="project">
                                 <i class="fas fa-atom project-icon"></i>
                                 <h2>Quantum SRNL Challenge</h2>
                                 <p>Hybrid-quantum classification models for identifying dangerous tornados with sklearn and Qiskit!</p>
                             </div>
                         </a>
-                        <a class="project-link" href="https://github.com/in-my-ellement/vincent-van-gesture" target="_blank">
+                        <a class="project-link" data-kind="hack" href="https://github.com/in-my-ellement/vincent-van-gesture" target="_blank">
                             <div class="project">
                                 <i class="fas fa-hand project-icon"></i>
                                 <h2>Vincent Van Gesture</h2>
                                 <p>Wave defense game controlled using hand gestures built with JavaScript and Godot!</p>
                             </div>
                         </a>
-                        <a class="project-link" href="https://github.com/jacobldavis/VR-61-Key-Piano" target="_blank">
+                        <a class="project-link" data-kind="hack" href="https://github.com/jacobldavis/VR-61-Key-Piano" target="_blank">
                             <div class="project">
                                 <i class="fas fa-vr-cardboard project-icon"></i>
                                 <h2>Virtual Reality Piano</h2>
-                                <p>Won the "Best Game Award" at CUhackit. VR environment built with Unity and C#!</p>
+                                <span class="project-award"><i class="fas fa-trophy"></i> Best Game, CUhackit</span>
+                                <p>VR environment built with Unity and C#!</p>
                             </div>
                         </a>
-                        <a class="project-link" href="https://github.com/jacobldavis/Leaftle" target="_blank">
+                        <a class="project-link" data-kind="hack" href="https://github.com/jacobldavis/Leaftle" target="_blank">
                             <div class="project">
                                 <i class="fas fa-leaf project-icon"></i>
                                 <h2>Leaftle</h2>
-                                <p>Won the "Best .tech Domain Award" at CUhackit. Song guessing game inspired by Wordle built with React!</p>
+                                <span class="project-award"><i class="fas fa-trophy"></i> Best .tech Domain, CUhackit</span>
+                                <p>Song guessing game inspired by Wordle built with React!</p>
                             </div>
                         </a>
-                        <a class="project-link" href="https://github.com/Quantiset/justParkour" target="_blank">
+                        <a class="project-link" data-kind="hack" href="https://github.com/Quantiset/justParkour" target="_blank">
                             <div class="project">
                                 <i class="fas fa-person-running project-icon"></i>
                                 <h2>JustParkour</h2>
-                                <p>Won "Hack for Good" at CUhackit. Turns Minecraft Parkour videos into interactive JustDance-like exercise games with MediaPipe and PyGame!</p>
+                                <span class="project-award"><i class="fas fa-trophy"></i> Hack for Good, CUhackit</span>
+                                <p>Turns Minecraft Parkour videos into interactive JustDance-like exercise games with MediaPipe and PyGame!</p>
                             </div>
                         </a>
-                        <a class="project-link" href="https://github.com/Quantiset/abacluster" target="_blank">
+                        <a class="project-link" data-kind="hack" href="https://github.com/Quantiset/abacluster" target="_blank">
                             <div class="project">
                                 <i class="fas fa-file-shield project-icon"></i>
                                 <h2>FileSnitch</h2>
-                                <p>Won "Best Use of MongoDB" at HoyaHacks. Dashboard for monitoring file usage on HPC clusters to aid digital forensics with Vue.js and MongoDB!</p>
+                                <span class="project-award"><i class="fas fa-trophy"></i> Best Use of MongoDB, HoyaHacks</span>
+                                <p>Dashboard for monitoring file usage on HPC clusters to aid digital forensics with Vue.js and MongoDB!</p>
                             </div>
                         </a>
-                        <a class="project-link" href="https://github.com/jacobldavis/offkey" target="_blank">
+                        <a class="project-link" data-kind="hack" href="https://github.com/jacobldavis/offkey" target="_blank">
                             <div class="project">
                                 <i class="fas fa-microphone project-icon"></i>
                                 <h2>Offkey</h2>
@@ -143,9 +177,31 @@
                 <div class="bodytext">
                     <h2>Wow, you've reached the end!</h2>
                     <p class="description"> Thanks for reading and stay tuned for more! <a href=#top>Click here to go back up!</a></p>
+                    <div class="end-photos">
+                        <img class="end-photo-wide" src="./images/hero-900.jpg" width="900" height="675" loading="lazy" alt="Jacob at NASA Goddard Space Flight Center in front of the Roman Space Telescope clean room">
+                        <img class="end-photo-tall" src="./images/scc-900.jpg" width="900" height="1200" loading="lazy" alt="Jacob next to his team's server rack at the SC26 Student Cluster Competition">
+                        <img class="end-photo-start" src="./images/where_it_started-900.jpg" width="900" height="600" loading="lazy" alt="Jacob walking past a metal sculpture in front of a glass building on campus">
+                    </div>
                 </div>
             </section>
         </div>
     </content>
+    <script>
+        (function () {
+            var buttons = document.querySelectorAll('.project-filters button');
+            var links = document.querySelectorAll('#grid .project-link');
+            buttons.forEach(function (button) {
+                button.addEventListener('click', function () {
+                    var filter = button.dataset.filter;
+                    buttons.forEach(function (b) {
+                        b.setAttribute('aria-pressed', String(b === button));
+                    });
+                    links.forEach(function (link) {
+                        link.hidden = filter !== 'all' && link.dataset.kind !== filter;
+                    });
+                });
+            });
+        })();
+    </script>
 </body>
 </html>
